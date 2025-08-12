@@ -5,6 +5,11 @@ description = "Un-Official Python client for interacting with DeepSeek's LLM API
 authors = [
     {name = "Dmitry Volkov", email = "dsvolk@gmail.com"},
 ]
+readme = "README.md"
+license = {text = "MIT"}
+homepage = "https://github.com/the-dsvolk/deepseek-client-python"
+repository = "https://github.com/the-dsvolk/deepseek-client-python"
+documentation = "https://github.com/the-dsvolk/deepseek-client-python"
 requires-python = ">=3.10"
 dependencies = [
     "requests==2.32.3",
